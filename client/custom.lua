@@ -1,0 +1,3 @@
+-- Client-only custom adapters. See docs/API.md.
+-- Config.Notification = 'custom'
+-- HB.Custom.Notification = { Notify = function(data) exports.my_notify:Show(data.description); return true end }

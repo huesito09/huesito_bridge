@@ -1,0 +1,7 @@
+-- Server-only hooks. Never expose money, inventory or key mutations through unvalidated network events.
+-- Example: Config.VehicleKeys = 'custom'
+-- HB.Custom.VehicleKeys = {
+--     GiveKeys = function(source, entity, plate) return exports.my_keys:Give(source, plate) == true end,
+--     RemoveKeys = function(source, entity, plate) return exports.my_keys:Remove(source, plate) == true end
+-- }
+-- See docs/API.md for signatures. Custom mutations must return true only on success.
