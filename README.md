@@ -1,6 +1,6 @@
 # HUESITO Bridge · v1.1.0
 
-**Huesito Dev — Unified FiveM Compatibility Layer**
+**Huesito Dev — Unified FiveM Compatibility Layer** 
 
 ![ESX](https://img.shields.io/badge/ESX-Verified-brightgreen)
 ![QBCore](https://img.shields.io/badge/QBCore-Verified-brightgreen)
